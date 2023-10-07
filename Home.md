@@ -8,5 +8,3 @@ This wiki is written in Japanese.
 こちらの動画をご覧ください。  
 📺 [RPGツクールMZ・MV向け3Dゲーム開発プラグインの始め方ガイド［Version 0.0.1］](https://youtu.be/JMB7sh3dAfg)  
 📥 [ダウンロードページ](https://pandako.itch.io/rpg-maker3d)にも基本的な情報が書かれています。
-
-
